@@ -2,4 +2,4 @@
 -c constraints.txt
 
 xblock[django]
-parsel
+parsel<1.8.0
