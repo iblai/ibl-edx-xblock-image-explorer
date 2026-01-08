@@ -5,6 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.1.1] - 2026-01-08 (IBL Branch)
+
+### Changed
+- Updated setup.py to properly declare Python 3.8+ support (was 3.11+)
+- Updated setup.py classifiers to explicitly include Django 3.2, 4.2, and 5.2 support
+- Changed repository URL to IBL repository
+- This IBL branch is maintained separately from upstream for IBL-specific deployments
+
+### Notes
+- Code is fully backward compatible with Django 3.2.x (Olive) and Python 3.8+
+- All features from version 3.1.0 are maintained
+
 ## [3.1.0] - 2026-01-07
 
 ### Added
